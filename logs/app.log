@@ -1,0 +1,146 @@
+2026-04-26T01:16:35.686+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.e.sql_withjava.SqlWithJavaApplication  : Starting SqlWithJavaApplication using Java 21.0.10 with PID 20880 (C:\Users\Abomlk\IdeaProjects\SQL_withJAVA\target\classes started by Abomlk in C:\Users\Abomlk\IdeaProjects\SQL_withJAVA)
+2026-04-26T01:16:35.693+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.e.sql_withjava.SqlWithJavaApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-04-26T01:16:36.502+03:00  INFO 20880 --- [SQL_withJAVA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-26T01:16:36.504+03:00  INFO 20880 --- [SQL_withJAVA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-04-26T01:16:36.537+03:00  INFO 20880 --- [SQL_withJAVA] [main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface org.example.sql_withjava.BookRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-04-26T01:16:36.537+03:00  INFO 20880 --- [SQL_withJAVA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 0 JDBC repository interfaces.
+2026-04-26T01:16:36.550+03:00  INFO 20880 --- [SQL_withJAVA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-26T01:16:36.551+03:00  INFO 20880 --- [SQL_withJAVA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-26T01:16:36.577+03:00  INFO 20880 --- [SQL_withJAVA] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 1 JPA repository interface.
+2026-04-26T01:16:37.076+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-26T01:16:37.090+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-26T01:16:37.090+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-26T01:16:37.158+03:00  INFO 20880 --- [SQL_withJAVA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1420 ms
+2026-04-26T01:16:37.338+03:00  INFO 20880 --- [SQL_withJAVA] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-26T01:16:37.758+03:00  INFO 20880 --- [SQL_withJAVA] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@426c0486
+2026-04-26T01:16:37.759+03:00  INFO 20880 --- [SQL_withJAVA] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-26T01:16:37.890+03:00  INFO 20880 --- [SQL_withJAVA] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-26T01:16:37.981+03:00  INFO 20880 --- [SQL_withJAVA] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-04-26T01:16:38.573+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-26T01:16:38.689+03:00  INFO 20880 --- [SQL_withJAVA] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-26T01:16:39.658+03:00  INFO 20880 --- [SQL_withJAVA] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-26T01:16:39.754+03:00  INFO 20880 --- [SQL_withJAVA] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-26T01:16:39.831+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-26T01:16:39.956+03:00  WARN 20880 --- [SQL_withJAVA] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-26T01:16:40.541+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-26T01:16:40.618+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-26T01:16:40.624+03:00  INFO 20880 --- [SQL_withJAVA] [main] o.e.sql_withjava.SqlWithJavaApplication  : Started SqlWithJavaApplication in 5.466 seconds (process running for 6.294)
+2026-04-26T01:16:41.039+03:00  INFO 20880 --- [SQL_withJAVA] [RMI TCP Connection(3)-172.21.160.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-26T01:16:41.041+03:00  INFO 20880 --- [SQL_withJAVA] [RMI TCP Connection(3)-172.21.160.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-26T01:16:41.046+03:00  INFO 20880 --- [SQL_withJAVA] [RMI TCP Connection(3)-172.21.160.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-04-26T01:20:30.010+03:00  WARN 20880 --- [SQL_withJAVA] [http-nio-8080-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2026-04-26T01:21:52.674+03:00  WARN 20880 --- [SQL_withJAVA] [http-nio-8080-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<org.example.sql_withjava.Model.Book> org.example.sql_withjava.Controller.DatabaseController.createBook(org.example.sql_withjava.Model.Book)]
+2026-04-26T01:22:27.624+03:00  WARN 20880 --- [SQL_withJAVA] [http-nio-8080-exec-9] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotSupportedException: Content-Type 'application/octet-stream' is not supported]
+2026-04-26T01:23:03.861+03:00  WARN 20880 --- [SQL_withJAVA] [http-nio-8080-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotSupportedException: Content-Type 'application/octet-stream' is not supported]
+2026-04-26T01:29:37.895+03:00  INFO 20880 --- [SQL_withJAVA] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-26T01:29:37.904+03:00  INFO 20880 --- [SQL_withJAVA] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-26T01:29:37.907+03:00  INFO 20880 --- [SQL_withJAVA] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-26T01:29:37.910+03:00  INFO 20880 --- [SQL_withJAVA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-26T01:29:37.915+03:00  INFO 20880 --- [SQL_withJAVA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-26T17:26:38.663+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.e.sql_withjava.SqlWithJavaApplication  : Starting SqlWithJavaApplication using Java 21.0.10 with PID 18148 (C:\Users\Abomlk\IdeaProjects\SQL_withJAVA\target\classes started by Abomlk in C:\Users\Abomlk\IdeaProjects\SQL_withJAVA)
+2026-04-26T17:26:38.667+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.e.sql_withjava.SqlWithJavaApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-04-26T17:26:38.733+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-26T17:26:38.733+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-26T17:26:39.640+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-26T17:26:39.642+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-04-26T17:26:39.676+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface org.example.sql_withjava.BookRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-04-26T17:26:39.677+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 26 ms. Found 0 JDBC repository interfaces.
+2026-04-26T17:26:39.690+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-26T17:26:39.691+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-26T17:26:39.717+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 21 ms. Found 1 JPA repository interface.
+2026-04-26T17:26:40.274+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-26T17:26:40.288+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-26T17:26:40.288+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-26T17:26:40.347+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1613 ms
+2026-04-26T17:26:40.522+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-26T17:26:40.915+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3018ab49
+2026-04-26T17:26:40.917+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-26T17:26:41.049+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-26T17:26:41.161+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-04-26T17:26:41.788+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-26T17:26:41.908+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-26T17:26:42.873+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-26T17:26:42.935+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-26T17:26:43.022+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-26T17:26:43.154+03:00  WARN 18148 --- [SQL_withJAVA] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-26T17:26:43.738+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-26T17:26:43.820+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-26T17:26:43.827+03:00  INFO 18148 --- [SQL_withJAVA] [restartedMain] o.e.sql_withjava.SqlWithJavaApplication  : Started SqlWithJavaApplication in 5.683 seconds (process running for 6.91)
+2026-04-26T17:26:44.464+03:00  INFO 18148 --- [SQL_withJAVA] [RMI TCP Connection(1)-172.21.160.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-26T17:26:44.464+03:00  INFO 18148 --- [SQL_withJAVA] [RMI TCP Connection(1)-172.21.160.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-26T17:26:44.468+03:00  INFO 18148 --- [SQL_withJAVA] [RMI TCP Connection(1)-172.21.160.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-04-26T17:30:07.757+03:00  INFO 18148 --- [SQL_withJAVA] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-26T17:30:07.764+03:00  INFO 18148 --- [SQL_withJAVA] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-26T17:30:07.772+03:00  INFO 18148 --- [SQL_withJAVA] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-26T17:30:07.775+03:00  INFO 18148 --- [SQL_withJAVA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-26T17:30:07.779+03:00  INFO 18148 --- [SQL_withJAVA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-26T19:16:25.601+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.e.sql_withjava.SqlWithJavaApplication  : Starting SqlWithJavaApplication using Java 21.0.10 with PID 10856 (C:\Users\Abomlk\IdeaProjects\SQL_withJAVA\target\classes started by Abomlk in C:\Users\Abomlk\IdeaProjects\SQL_withJAVA)
+2026-04-26T19:16:25.604+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.e.sql_withjava.SqlWithJavaApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-04-26T19:16:25.659+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-26T19:16:25.659+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-26T19:16:26.532+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-26T19:16:26.534+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-04-26T19:16:26.563+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface org.example.sql_withjava.BookRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-04-26T19:16:26.564+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24 ms. Found 0 JDBC repository interfaces.
+2026-04-26T19:16:26.574+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-26T19:16:26.574+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-26T19:16:26.600+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 1 JPA repository interface.
+2026-04-26T19:16:27.109+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-26T19:16:27.123+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-26T19:16:27.124+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-26T19:16:27.179+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1519 ms
+2026-04-26T19:16:27.376+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-26T19:16:27.708+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1c2cc9a
+2026-04-26T19:16:27.709+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-26T19:16:27.814+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-26T19:16:27.886+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-04-26T19:16:28.428+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-26T19:16:28.529+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-26T19:16:29.349+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-26T19:16:29.407+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-26T19:16:29.488+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-26T19:16:29.606+03:00  WARN 10856 --- [SQL_withJAVA] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-26T19:16:30.140+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-26T19:16:30.211+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-26T19:16:30.218+03:00  INFO 10856 --- [SQL_withJAVA] [restartedMain] o.e.sql_withjava.SqlWithJavaApplication  : Started SqlWithJavaApplication in 5.141 seconds (process running for 6.164)
+2026-04-26T19:16:30.556+03:00  INFO 10856 --- [SQL_withJAVA] [RMI TCP Connection(3)-172.21.160.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-26T19:16:30.556+03:00  INFO 10856 --- [SQL_withJAVA] [RMI TCP Connection(3)-172.21.160.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-26T19:16:30.557+03:00  INFO 10856 --- [SQL_withJAVA] [RMI TCP Connection(3)-172.21.160.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-26T19:17:46.775+03:00  INFO 10856 --- [SQL_withJAVA] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-26T19:17:46.781+03:00  INFO 10856 --- [SQL_withJAVA] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-26T19:17:46.786+03:00  INFO 10856 --- [SQL_withJAVA] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-26T19:17:46.788+03:00  INFO 10856 --- [SQL_withJAVA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-26T19:17:46.793+03:00  INFO 10856 --- [SQL_withJAVA] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
